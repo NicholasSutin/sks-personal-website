@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+    <title>Sri Kiran Sripada's Personal Website</title>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, user-scalable=no"
+    />
+    <link rel="stylesheet" href="styles.css" />
+
+      <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"> -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@master/devicon.min.css">
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+Telugu:wght@400;700&display=swap">
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="website_header">
+	  <div class="image-circle"></div>
+
+      <h1><b>Hey! I'm Sri Kiran Sripada</b></h1>
+      <p>Computer Science @ University of Connecticut '26</p>
+      <p>Aspiring full-stack software engineer</p>
+
+      <div class="header_links">
+        <a href="https://github.com/sks21010" target="_blank">
+          <img src="images/github_icon.png" alt="github"/>
+        </a>
+        <a href="https://linkedin.com/in/sri-kiran-sripada/" target="_blank">
+          <img src="images/linkedin_icon.png" alt="linkedin"/>
+        </a>
+      </div>
+    </header>
+
+    <!-- Nav -->
+	<nav class="website_nav">
+		<a href="#education" class="active">My Education &#128218;</a>
+		<a href="#experience">Experience &#128161;</a>
+		<a href="#projects">Projects &#128187;</a>
+		<a href="#hobbies">Interests & Hobbies! &#128690;</a>
+	</nav>
+
+    <!-- Main -->
+    <div class="content">
+      <!-- Introduction -->
+      <section id="education">
+        <div class="education_content">
+          <header>
+            <h2>My Education &#128218;</h2>
+          </header>
+          <div class="education_text_and_img">
+            <p>
+              I'm a Computer Science student at the University of Connecticut
+              (May 2026). So far, I've taken classes in data structures,
+              algorithms, and systems programming. Through these classes, I've
+              gained skills in Python and C. But, look at my experience and
+              projects to find out what else I know!
+            </p>
+
+            <img src="images/uconn_edu_logo.jpg" alt="University of Connecticut Logo" />
+          </div>
+        </div>
+      </section>
+
+      <!-- First Section -->
+      <section id="experience">
+        <div class="projects_content">
+          <header>
+            <h2>Experience</h2>
+          </header>
+
+          <div class="slideshow-container">
+            <!-- Radio buttons for navigation -->
+            <input
+              type="radio"
+              name="experience-slide"
+              id="experience-slide1"
+              checked
+            />
+            <input
+              type="radio"
+              name="experience-slide"
+              id="experience-slide2"
+            />
+
+            <!-- Navigation buttons -->
+            <div class="navigation">
+              <label for="experience-slide1" class="nav-button">Prev</label>
+              <label for="experience-slide2" class="nav-button">Next</label>
+              <!-- Add more labels if you have more slides -->
+            </div>
+
+            <!-- Slides -->
+            <div class="slides">
+              <!-- Slide for the Nightlife app -->
+              <div class="slide">
+                <div class="project_name_and_pic">
+                  <h3>Nightlife App</h3>
+                  <h4>May 2024 - Present</h4>
+                  <img
+                    class="project_name_and_pic"
+                    src="images/nightlife_logo.webp"
+                    alt="nightlife app logo"
+                  />
+                </div>
+                <div class="project_description">
+                  <div>
+                    <ul>
+                      <li>Developing an application that allows college students to both host and attend social events on and off campuses</li>
+                      <li>Designed an ER diagram for AWS RDS (PostgreSQL) relational database</li>
+                      <li>Created a technical architecture diagram involving AWS components such as Cognito, AppSync, and RDS</li>
+                      <li>Created UI/UX screens for the app using SwiftUI</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide for the stocks analysis tool project -->
+              <div class="slide">
+                <div class="project_name_and_pic">
+                  <h3>Headstarter AI</h3>
+                  <h4>Jul 2024 - Sep 2024</h4>
+                  <img
+                    class="project_name_and_pic"
+                    src="images/headstarter_logo.jpg"
+                    alt="headstarter logo"
+                  />
+                </div>
+                <div class="project_description">
+                  <div>
+                    <ul>
+                      <li>Part of a team that is working on 5 web-based and AI projects over a period of 5 weeks</li>
+                      <li>Utilizing front end frameworks such as React.js, Next.js, and AWS to deploy cloud-based applications</li>
+                      <li>Developing a customer support service that uses generative AI via OpenAI APIs</li>
+                      <li>Final project will take a startup's current backlog and build it up to meet business requirements</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+
+
+      <!-- Second Section -->
+      <section id="projects">
+        <div class="projects_content">
+          <header>
+            <h2>Projects</h2>
+          </header>
+
+          <div class="slideshow-container">
+            <!-- Radio buttons for navigation -->
+            <input
+              type="radio"
+              name="project-slide"
+              id="project-slide1"
+              checked
+            />
+            <input type="radio" name="project-slide" id="project-slide2" />
+            <input type="radio" name="project-slide" id="project-slide3" />
+            <input type="radio" name="project-slide" id="project-slide4" />
+
+            <!-- Navigation buttons -->
+            <div class="navigation">
+              <label for="project-slide1" class="nav-button">Project 1</label>
+              <label for="project-slide2" class="nav-button">Project 2</label>
+              <label for="project-slide3" class="nav-button">Project 3</label>
+              <label for="project-slide4" class="nav-button">Project 4</label>
+            </div>
+
+            <!-- Slides -->
+            <div class="slides">
+              <!-- Slide for the Stock Analysis Web Tool -->
+              <div class="slide">
+                <div class="project_name_and_pic">
+                  <h3>Stock Analysis Web Tool</h3>
+                  <img
+                    class="project_name_and_pic"
+                    src="images/stocks_analysis.jpg"
+                    alt="A ThinkOrSwim-like trading chart showcase"
+                  />
+                  <div class="project-link">
+                    <a
+                      href="https://stocks-analysis-tool.streamlit.app"
+                      target="_blank"
+                      title="Come on, don't be shy! Click it!"
+                      >Click here to see it! &#128640;</a
+                    >
+                  </div>
+                </div>
+                <div class="project_description">
+                  <div>
+                    <ul>
+                      <li>Generated historical insights for NASDAQ 100 stocks by loading data onto a cloud-based application</li>
+                      <li>Provisioned AWS RDS to store historical stock price data</li>
+                      <li>Utilized PostgreSQL, Python NumPy, Pandas DataFrames, and Pyscopg2 libraries to store and manipulate raw financial data</li>
+                      <li>Used Python Plotly and Streamlit to create interactive data visualizations with a sleek, user-friendly UI</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide for the AI Inventory Management App -->
+              <div class="slide">
+                <div class="project_name_and_pic">
+                  <h3>AI Inventory Management App</h3>
+                  <img
+                    class="project_name_and_pic"
+                    src="images/ai_inventory_management_techs_used.webp"
+                    alt="Next.js, React, JavaScript, Firebase, and OpenAI Icons"
+                  />
+                  <div class="project-link">
+                    <a
+                      href="https://ai-inventory-tracker.sksri.tech/"
+                      target="_blank"
+                      title="Come on, don't be shy! Click it!"
+                      >Click here to see it! &#128640;</a
+                    >
+                  </div>
+                </div>
+                <div class="project_description">
+                  <div>
+                    <ul>
+                      <li>Built a web app that allows users to manually, or via AI & camera, store and remove items from inventory</li>
+                      <li>Used OpenAI API to classify user-taken images from React Camera Pro and log them into a GCP Firebase database</li>
+                      <li>Utilized Next.js and React Material UI to create a sleek front-end interface</li>
+                      <li>Provisioned a public read & write NoSQL Cloud Firestore database to store data about item names and quantities</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide for Personal Website -->
+              <div class="slide">
+                <div class="project_name_and_pic">
+                  <h3>Personal Website</h3>
+                  <img
+                    class="project_name_and_pic"
+                    src="images/personal_website_technical_architecture_diagram.webp"
+                    alt="Diagram flow of Developer to Github to AWS CodePipeline to AWS S3 to Amazon Cloudfront (connected to AWS Certificate Manager) to Amazon Route 53, viewed by the client back to AWS S3."
+                  />
+                </div>
+                <div class="project_description">
+                  <div>
+                    <ul>
+                      <li>Created a personal website with HTML, CSS, & AWS Services to showcase my experiences and projects</li>
+                      <li>Implemented a CI/CD pipeline with GitHub, AWS CodePipeline, and Amazon S3</li>
+                      <li>Provisioned Amazon Cloudfront, Route 53, and ACM to set up TLS for a custom domain</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Slide for the Nightlife App -->
+              <div class="slide">
+                <div class="project_name_and_pic">
+                  <h3>Nightlife App</h3>
+                  <img
+                    class="project_name_and_pic"
+                    src="images/nightlife_logo.webp"
+                    alt="nightlife logo"
+                  />
+                </div>
+                <div class="project_description">
+                  <div>
+                    <ul>
+                      <li>Developing an application that allows college students to both host and attend social events on and off campuses</li>
+                      <li>Designed an ER diagram for AWS RDS (PostgreSQL) relational database</li>
+                      <li>Created a technical architecture diagram involving AWS components such as Cognito, AppSync, and RDS</li>
+                      <li>Created UI/UX screens for the app using SwiftUI</li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Get Started -->
+      <section id="hobbies">
+        <div class="education_content">
+          <header>
+            <h2>My Hobbies &#128690;</h2>
+          </header>
+          <div class="education_text_and_img">
+            <p>
+              In my free time, I love cycling along the local roads and trails
+              around my hometown. When I'm running late for dinner, I channel my
+              inner Edsger Dijkstra! <br />
+
+              <br />
+
+              When I'm indoors, I enjoy writing historical fiction. My favorite
+              setting and time period is the Mediterranean during the Byzantine
+              era. Ἐν τούτῳ νίκα! In hoc signo vinces!
+            </p>
+
+            <img src="images/cycling.jpg" alt="" />
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <p>&copy; 2024 Sri Kiran Sripada. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
